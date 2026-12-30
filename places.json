@@ -1,0 +1,750 @@
+{
+ "city": "الرياض",
+ "updated": "2026-12-30",
+ "source": "https://riyadh.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "masmak",
+   "name": "قصر المصمك",
+   "area": "حي الثميري في الديرة",
+   "about": "باب كبير، وفيه باب صغير ما يمر منه إلا واحد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D9%85%D8%B5%D9%85%D9%83%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/masmak.html",
+   "note": "مفتوح بعد الترميم، والدخول مجاني. من الأحد إلى الخميس من 8 صباحًا إلى 9 مساءً، والجمعة من 4 العصر إلى 8 مساءً (دليلان من يوليو 2025 ومايو 2026). السبت مختلف عليه: يبدأ من 9 صباحًا وينتهي 8 مساءً في الأول، ومن 8 إلى 9 في الثاني، فامش على الأضيق",
+   "geo": [
+    24.6312,
+    46.7134
+   ]
+  },
+  {
+   "id": "wall-dahou",
+   "name": "بوابة الثميري والسور وحي الدحو",
+   "area": "شرق منطقة قصر الحكم",
+   "about": "السور راح، وخطه مرسوم على الشارع",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AB%D9%85%D9%8A%D8%B1%D9%8A%20%D9%88%D8%A7%D9%84%D8%B3%D9%88%D8%B1%20%D9%88%D8%AD%D9%8A%20%D8%A7%D9%84%D8%AF%D8%AD%D9%88%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/riyadh-wall.html",
+   "note": "البوابة والشارع مفتوحان دايمًا. الدحو فُتح للزوار في مارس 2023 بعد تطويره حسب ويكيبيديا، وما وجدنا صفحة من 2026 تؤكد وش الشغال فيه اليوم",
+   "geo": [
+    24.63083,
+    46.71528
+   ]
+  },
+  {
+   "id": "zal",
+   "name": "سوق الزل",
+   "area": "بجوار قصر الحكم",
+   "about": "الزل هو السجاد، والحراج ما يحتاج دعوة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B2%D9%84%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/souq-al-zal.html",
+   "note": "يوميًا من 3:30 العصر إلى 10:30 ليلًا (دليل محدث في سبتمبر 2026). الحراج في بعض الأيام وأكثره الجمعة، وما وجدنا له ساعة ثابتة",
+   "geo": [
+    24.62917,
+    46.71222
+   ]
+  },
+  {
+   "id": "qasr-hukm",
+   "name": "قصر الحكم وجامع الإمام تركي",
+   "area": "الديرة",
+   "about": "قصر وجامع كان بينهما ممر فوق الناس",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AD%D9%83%D9%85%20%D9%88%D8%AC%D8%A7%D9%85%D8%B9%20%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85%20%D8%AA%D8%B1%D9%83%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/qasr-al-hukm.html",
+   "note": "الجامع يفتح للصلوات. القصر مقر حكومي ويفتح للناس في مناسبات: آخرها جولات مسائية من 23 إلى 26 سبتمبر 2026 لليوم الوطني، من 5 إلى 10 مساءً. ما وجدنا جولات بعدها، فاكتفِ بالميدان والواجهة وراقب اليوم الوطني القادم",
+   "geo": [
+    24.63,
+    46.71083
+   ]
+  },
+  {
+   "id": "murabba",
+   "name": "قصر المربع",
+   "area": "مركز الملك عبدالعزيز التاريخي",
+   "about": "بيت طين، ويُذكر أن فيه أول مصعد في المملكة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/murabba.html",
+   "note": "مفتوح للزوار حسب دليل من أبريل 2026، وبينه وبين المتحف الوطني نحو 5 دقائق مشيًا. صفحة روح السعودية تكتب من السبت إلى الخميس من 9 صباحًا إلى 12 ظهرًا ومن 5 العصر إلى 8 مساءً، والجمعة من 5 إلى 8 مساءً. الصفحة بلا تاريخ، وفي مكان آخر منها الدوام متصل من 9 إلى 8، فتعال في وقت الفترتين",
+   "geo": [
+    24.6465,
+    46.7093
+   ]
+  },
+  {
+   "id": "red-palace",
+   "name": "القصر الأحمر",
+   "area": "مركز الملك عبدالعزيز التاريخي",
+   "about": "مجلس وزراء، ثم ديوان مظالم، والحين فندق",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/murabba.html",
+   "note": "يستقبل الزوار من 1 يناير 2027. ما أُعلن إذا كان الدخول لغير النزلاء بحجز",
+   "geo": [
+    24.6425,
+    46.70917
+   ]
+  },
+  {
+   "id": "manfuhah",
+   "name": "منفوحة ومسجد القبلي",
+   "area": "جنوب الرياض، قرب الدائري الجنوبي",
+   "about": "جارة الرياض اللي ابتلعتها الرياض",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%86%D9%81%D9%88%D8%AD%D8%A9%20%D9%88%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%82%D8%A8%D9%84%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/batha-manfuhah.html",
+   "note": "المسجد يفتح للصلوات"
+  },
+  {
+   "id": "water-tower",
+   "name": "برج مياه الرياض",
+   "area": "الفوطة، طرف مركز الملك عبدالعزيز التاريخي",
+   "about": "بنوا راسه أول، ثم رفعوه",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B1%D8%AC%20%D9%85%D9%8A%D8%A7%D9%87%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/murabba.html",
+   "note": "تشوفه من الشارع ومن حديقة الوطن تحته. فيه مطعم في الراس حسب سعوديبيديا، وما وجدنا في 2026 ما يؤكد أنه يستقبل زوارًا",
+   "geo": [
+    24.645,
+    46.71222
+   ]
+  },
+  {
+   "id": "nasiriyah",
+   "name": "بوابة الناصرية",
+   "area": "الناصرية، قرب وزارة الخارجية",
+   "about": "بوابة لقصر ما عاد موجودًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/landmarks.html",
+   "note": "تشوفها من الشارع في أي وقت",
+   "geo": [
+    24.64748,
+    46.69052
+   ]
+  },
+  {
+   "id": "malaz",
+   "name": "حي الملز، «الرياض الجديدة»",
+   "area": "الملز",
+   "about": "هنا تعلمت الرياض الفيلا والشارع المستقيم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%8A%20%D8%A7%D9%84%D9%85%D9%84%D8%B2%D8%8C%20%C2%AB%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%C2%BB%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/landmarks.html",
+   "note": "حي سكني مفتوح",
+   "geo": [
+    24.66472,
+    46.73528
+   ]
+  },
+  {
+   "id": "railway",
+   "name": "محطة قطار الرياض",
+   "area": "الصناعية القديمة، قرب الملز",
+   "about": "الخط من 1951، والمبنى أصغر منه بـ30 سنة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D8%B7%D8%A9%20%D9%82%D8%B7%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/landmarks.html",
+   "note": "محطة عاملة لقطارات الشرق، مو متحفًا. وثقتها أمانة الرياض في «ذاكرة الرياض»",
+   "geo": [
+    24.6503,
+    46.7406
+   ]
+  },
+  {
+   "id": "tuwaiq-palace",
+   "name": "قصر طويق وممشى الحي الدبلوماسي",
+   "area": "حي السفارات",
+   "about": "سور يتلوى 800 متر، والخيمة طالعة منه",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%B7%D9%88%D9%8A%D9%82%20%D9%88%D9%85%D9%85%D8%B4%D9%89%20%D8%A7%D9%84%D8%AD%D9%8A%20%D8%A7%D9%84%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/parks.html",
+   "note": "الحي مفتوح من بوابات أمنية يسألونك فيها عن هويتك ووجهتك (أبريل 2026). القصر أُعلن تحويله إلى فندق بوتيك سنة 2022، وما وجدنا إعلان افتتاحه",
+   "geo": [
+    24.6885,
+    46.6195
+   ]
+  },
+  {
+   "id": "national-museum",
+   "name": "المتحف الوطني",
+   "area": "المربع",
+   "about": "واجهته كثيب، ودخوله مجاني",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/national-museum.html",
+   "note": "السبت ومن الاثنين إلى الأربعاء من 9 صباحًا إلى 7 مساءً، والخميس من 9 صباحًا إلى 10 ليلًا، والجمعة من 2 ظهرًا إلى 10 ليلًا. مقفل الأحد. الدخول مجاني، وبعض المعارض المؤقتة بتذكرة لوحدها، والدوام يتغير في رمضان (أبريل ومايو 2026)",
+   "geo": [
+    24.64722,
+    46.71083
+   ]
+  },
+  {
+   "id": "black-gold",
+   "name": "متحف الذهب الأسود",
+   "area": "كابسارك، طريق المطار",
+   "about": "متحف نفط ما فيه حفارة، فيه فن",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/museums.html",
+   "note": "الاثنين إلى الخميس من 10 صباحًا إلى 10 ليلًا، الجمعة والسبت من 4 العصر إلى 10 ليلًا، ومقفل الأحد. مجاني بحجز مسبق (دليل محدث في 29 يوليو 2026)",
+   "geo": [
+    24.8792,
+    46.7221
+   ]
+  },
+  {
+   "id": "saqr",
+   "name": "متحف صقر الجزيرة للطيران",
+   "area": "الدائري الشرقي بين مخرجي 10 و11",
+   "about": "طيارة ركاب كاملة تستقبلك على الدائري",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%B5%D9%82%D8%B1%20%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D9%84%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/museums.html",
+   "note": "فترتان: من 8 إلى 11 صباحًا، ومن 4 العصر إلى 9 مساءً، والدخول 10 ريالات (دليل من مايو 2026). الدليل ما يحدد الأيام، فتأكد منها قبل المشوار",
+   "geo": [
+    24.7538,
+    46.7392
+   ]
+  },
+  {
+   "id": "fahd-library",
+   "name": "مكتبة الملك فهد الوطنية",
+   "area": "العليا، طريق الملك فهد",
+   "about": "مكتبة قديمة كاملة مخبأة داخل مكتبة جديدة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%83%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D9%81%D9%87%D8%AF%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/museums.html",
+   "note": "تفتح في نهاية الأسبوع: الجمعة من 1 ظهرًا إلى 12 ليلًا، والسبت من 10 صباحًا إلى 10 ليلًا (إعلان يوليو 2025). ما وجدنا ساعات باقي الأيام منشورة، ولا إعلانًا أحدث",
+   "geo": [
+    24.68583,
+    46.68694
+   ]
+  },
+  {
+   "id": "hukm-station",
+   "name": "محطة قصر الحكم",
+   "area": "الديرة",
+   "about": "حديقة تحت الأرض بـ35 مترًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D8%B7%D8%A9%20%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AD%D9%83%D9%85%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/qasr-al-hukm.html",
+   "note": "مفتوحة مع المترو: من 5:30 صباحًا إلى 12 ليلًا، والجمعة من 10 صباحًا. فيها المساران الأزرق والبرتقالي"
+  },
+  {
+   "id": "kafd",
+   "name": "كافد ومحطته",
+   "area": "شمال الرياض",
+   "about": "تمشي بين الأبراج وما تطلع للشمس",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%81%D8%AF%20%D9%88%D9%85%D8%AD%D8%B7%D8%AA%D9%87%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/kafd.html",
+   "note": "الحي والمحطة مفتوحان. القطار الداخلي المعلق ما اشتغل، وموعده المعلن 2027",
+   "geo": [
+    24.7628,
+    46.6403
+   ]
+  },
+  {
+   "id": "kingdom",
+   "name": "برج المملكة وجسره",
+   "area": "العليا",
+   "about": "الفتحة حيلة على نظام البناء",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9%20%D9%88%D8%AC%D8%B3%D8%B1%D9%87%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/kingdom-bridge.html",
+   "note": "الجسر من السبت إلى الخميس من 12 ظهرًا إلى 10:30 ليلًا، والجمعة من 4 العصر. الكبير 138 ريالًا والطفل من 4 إلى 10 سنوات 69، وتحت 4 سنوات مجانًا (أبريل 2026، بعد ما تضاعف السعر)",
+   "geo": [
+    24.7113,
+    46.6744
+   ]
+  },
+  {
+   "id": "riyadh-art",
+   "name": "الرياض آرت على الطريق",
+   "area": "ميدان الحرس الوطني وميدان صنعاء",
+   "about": "شارع يعزف النشيد تحت كفراتك",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20%D8%A2%D8%B1%D8%AA%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/free-places.html",
+   "note": "العملان مكشوفان طول اليوم. العشرة الباقية ما اكتملت حتى 17 ديسمبر 2026"
+  },
+  {
+   "id": "salam",
+   "name": "متنزه سلام",
+   "area": "السلام، جنوب غرب قصر الحكم",
+   "about": "مزرعة نخل قديمة صارت بحيرة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%B3%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/parks.html",
+   "note": "من العصر إلى نحو 12 ليلًا، ويقفل الأحد غالبًا للصيانة، والدخول نحو 5 إلى 5.75 ريال من عمر 3 سنوات (دليل منشور في أكتوبر 2025، والمواعيد تتغير بالموسم)",
+   "geo": [
+    24.62083,
+    46.70833
+   ]
+  },
+  {
+   "id": "namar",
+   "name": "وادي نمار",
+   "area": "غرب الرياض",
+   "about": "بحيرة طولها كيلوان من سد عمره 67 سنة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AF%D9%8A%20%D9%86%D9%85%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/parks.html",
+   "note": "كان يستقبل الزوار ضمن وجهات صيف السعودية في يوليو 2026، وما وجدنا رسوم دخول ولا ساعات منشورة"
+  },
+  {
+   "id": "utaiqah",
+   "name": "خلايا وادي حنيفة في العتيقة",
+   "area": "العتيقة، جنوب الوسط",
+   "about": "محطة تنظيف ماء يشتغل فيها السمك",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AE%D9%84%D8%A7%D9%8A%D8%A7%20%D9%88%D8%A7%D8%AF%D9%8A%20%D8%AD%D9%86%D9%8A%D9%81%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D8%AA%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/parks.html",
+   "note": "تشوفه من الحديقة اللي جنبه ومن الطريق. ما وجدنا جولة زوار رسمية داخله",
+   "geo": [
+    24.5929,
+    46.708
+   ]
+  },
+  {
+   "id": "edge",
+   "name": "حافة العالم",
+   "area": "جبل فهرين، شمال غرب الرياض",
+   "about": "اقرأ وضعها قبل ما تشغل السيارة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%A7%D9%81%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/edge-of-the-world.html",
+   "note": "صفحة روح السعودية تكتب حالتها «مغلقة مؤقتًا» بلا سبب ولا موعد (قُرئت 30 ديسمبر 2026). أدلة منشورة في 2026 تقول إن الناس يدخلون وإن الإغلاق ما يُطبق. القرار الآمن: اسأل مشغلًا مرخصًا في نفس الأسبوع",
+   "geo": [
+    24.946,
+    45.9909
+   ]
+  },
+  {
+   "id": "hair",
+   "name": "بحيرات الحائر",
+   "area": "جنوب الرياض، آخر وادي حنيفة",
+   "about": "نهر دايم صنعته مدينة ما فيها نهر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%AD%D9%8A%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AD%D8%A7%D8%A6%D8%B1%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/parks.html",
+   "note": "محمية أراضٍ رطبة معلن لها تطوير، وما وجدنا مواعيد دخول رسمية. فلا تدخل إلا من طريق عام واضح",
+   "geo": [
+    24.3867,
+    46.825
+   ]
+  },
+  {
+   "id": "abu-qidd",
+   "name": "درب أبا القد",
+   "area": "قصور آل مقبل، غرب الرياض",
+   "about": "درج جبلي مقاسه جمل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%B1%D8%A8%20%D8%A3%D8%A8%D8%A7%20%D8%A7%D9%84%D9%82%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/desert-trips.html",
+   "note": "درب جبلي مكشوف، ما وجدنا له بوابة ولا مواعيد ولا جهة تشغله"
+  },
+  {
+   "id": "najd-village",
+   "name": "القرية النجدية",
+   "area": "طريق التخصصي، العليا",
+   "about": "فروعه الثلاثة مبنية على هيئة قرية نجدية، والجلسة الأحلى على الأرض تحت الرواق. الخبز يطلع وقت الطلب، والختام «تطلي»: كاسترد مخبوز بالفستق. سفرة الأوليين بـ139 ريال للشخص حسب دليل 2026، وغداء العصرية بـ79.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D9%86%D8%AC%D8%AF%D9%8A%D8%A9%20Najd%20Village%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "haila",
+   "name": "مقهى هيلة",
+   "area": "سوق الزل، الديرة",
+   "about": "كل كرسي وطاولة فيه مشترى من سوق الزل نفسه، يعني تجلس على بضاعة السوق. الطاولات الصغيرة في السكة أحلى وقت الغروب، واطلب الكليجا أو حلا دبس التمر مع القهوة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D9%87%D9%8A%D9%84%D8%A9%20%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B2%D9%84%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20Haila%20Cafe",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "sikkat-alatimah",
+   "name": "سكة الأطعمة",
+   "area": "منطقة قصر الحكم، بين سوق الزل وشارع الثميري",
+   "about": "افتتحتها الهيئة الملكية لمدينة الرياض في رمضان، مارس 2026، بـ45 محلًا من أصل 84 مخططة. تلقى فيها كرك ولقيمات وحنيني ومراصيع، ومحل للقهوة السعودية والتمور، وساحة للفعاليات. أقرب مترو محطة قصر الحكم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%83%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B7%D8%B9%D9%85%D8%A9%20%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AD%D9%83%D9%85%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20Azzal%20Street%20Food",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "irth",
+   "name": "إرث",
+   "area": "الديرة، ركن سوق المعيقلية",
+   "about": "أكل سعودي بتقديم جديد على ركن السوق القديم. وإرث اسم مشروع أعلنته هيئة فنون الطهي في 2024 لثلاث مدن منها الرياض، يطبخ فيه طهاة محليون وتُعرض منتجات محلية. جرّب شوربة العلا، لحم وقمح، وحمسة الروبيان الحامضة. يفتح 8 الصباح أغلب الأيام، والشخص بين 80 و150 ريال، ومناسب قبل لفة الأسواق القديمة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Irth%20%D8%A5%D8%B1%D8%AB%20%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D9%82%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "thara",
+   "name": "Thara",
+   "area": "النرجس",
+   "about": "من برّا مبنى عصري، وتدخل تلقاه بيتًا نجديًا. يستقبلونك بالقهوة والتمر مع غموس طحينة، وبعدها جرّب سمبوسة لحم الجمل أو السليق. الشخص بين 120 و180 ريال حسب مراجعة 2026.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Thara%20restaurant%20%D8%A7%D9%84%D9%86%D8%B1%D8%AC%D8%B3%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "fi-glbak",
+   "name": "في قلبك",
+   "area": "المحمدية",
+   "about": "جذع شجرة كامل معلق من السقف فوق الطاولات. هذا أول مطعم للشيف هشام باعشن، وقائمته تمشي على خمس مناطق سعودية: سمك دنيس بيخنة الدبس، ورز شرقاوي فوقه بصل محمّر، وكنافة بعدها. الحصص للمشاركة، فتعالوا مجموعة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Fi%20Glbak%20%D9%81%D9%8A%20%D9%82%D9%84%D8%A8%D9%83%20%D8%A7%D9%84%D9%85%D8%AD%D9%85%D8%AF%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "aseeb-yasmin",
+   "name": "عسيب",
+   "area": "طريق أنس بن مالك، الياسمين",
+   "about": "يستقبلونك بالبخور والتمر والقهوة قبل المنيو، وتختار بين طاولة ومجلس وجلسة أرضية في الدور الثاني. جرّب رز الدجاج المبهر أو المرقوق، ومفتشو ميشلان نصحوا بسمبوسة الجبن بالعسل للحلا. يفتح من 6:30 الصبح، والحجز أريح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D8%B3%D9%8A%D8%A8%20Aseeb%20%D8%B7%D8%B1%D9%8A%D9%82%20%D8%A3%D9%86%D8%B3%20%D8%A8%D9%86%20%D9%85%D8%A7%D9%84%D9%83%20%D8%A7%D9%84%D9%8A%D8%A7%D8%B3%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tofareya",
+   "name": "Tofareya",
+   "area": "طريق أنس بن مالك، الملقا",
+   "about": "المنيو نفسه رحلة بين المناطق: كباب حساوي من الشرقية، ومندي على طريقة عسير والباحة، ومرقوق للرياض. فرش كليم ملون وثريات من الخوص، والقهوة بالهيل أول ما تجلس. انتبه: دليل ميشلان يقول ما يقبلون بطاقات ائتمان.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Tofareya%20restaurant%20Al%20Malqa%20Riyadh",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "mirzam",
+   "name": "مرزام",
+   "area": "النخيل، طريق التخصصي",
+   "about": "يفتح 5 الفجر ويقفل بعد الظهر، فطور سعودي من أكثر من منطقة على سفرة وحدة. اطلب الكبدة الحجازية وبيض المغش، واختمها بالمعصوب. دليل ميشلان عطاه «بيب غورماند»، وهي علامته للأكل الجيد بسعر معقول.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Mirzam%20%D9%85%D8%B1%D8%B2%D8%A7%D9%85%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%20%D8%A7%D9%84%D9%86%D8%AE%D9%8A%D9%84%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tameesa",
+   "name": "تميسة",
+   "area": "الياسمين",
+   "about": "ألوان ولمسة قديمة ومطبخ وراء زجاج تشوف فيه الخبز يطلع من التنور. فول ومتبّل ومطبّق مع التميس، والعريكة للي يحب يختم بحلا. حجازي في شمال الرياض ومعه «بيب غورماند» من ميشلان، والصباح أضمن وقت لأن المصادر تختلف على ساعة إغلاقه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Tameesa%20%D8%AA%D9%85%D9%8A%D8%B3%D8%A9%20%D8%A7%D9%84%D9%8A%D8%A7%D8%B3%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "nomas",
+   "name": "نوماس",
+   "area": "حي السفارات، فندق ماريوت",
+   "about": "35 كرسي بس، وعزف عود حي، وقائمة تلف المملكة: ورق عنب بلحم حائل، وجريش مع دجاج بالمصمنة، وكليجا قصيمية بكريمة القرفة والورد. طبق الجريش بـ165 ريال في مراجعة 2026. يفتح للعشاء من 6 المغرب، والحجز أضمن.",
+   "map": "https://www.google.com/maps/search/?api=1&query=NOMAS%20Marriott%20Riyadh%20Diplomatic%20Quarter%20%D9%86%D9%88%D9%85%D8%A7%D8%B3",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "suhail",
+   "name": "سهيل",
+   "area": "النخيل، مركز ميفك",
+   "about": "الحنيني هنا صار تشيز كيك، وستيك الإبل يجي مع بطاطس مهروسة بالزعفران. اللي يبي الأصل يلقى الجريش والقرصان ومبشور اللحم الحجازي على نفس القائمة. يفتح من الظهر إلى 1 بعد نصف الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Suhail%20restaurant%20%D8%B3%D9%87%D9%8A%D9%84%20%D9%85%D8%B1%D9%83%D8%B2%20%D9%85%D9%8A%D9%81%D9%83%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "wadi",
+   "name": "وادي",
+   "area": "ليسن فالي",
+   "about": "شجرة معدنية وسط الصالة تمسك ضوء النهار، ورموز من كهوف العلا على الأرض والجدران. اطلب «بطان»، سمك على الفحم بصلصة طماطم وتمر هندي، وبعده «غراميل»، فطيرة منفوشة مستوحاة من صخور العلا. لقب شيف السنة في أول دليل غو وميو للسعودية راح لود صالح من هذا المطبخ، والشخص بين 300 و400 ريال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Wadi%20restaurant%20Laysen%20Valley%20%D9%88%D8%A7%D8%AF%D9%8A%20%D9%84%D9%8A%D8%B3%D9%86%20%D9%81%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dakkat-haretna",
+   "name": "دكة حارتنا",
+   "area": "المونسية",
+   "about": "القط العسيري على الجدران والشبابيك رواشين حجازية، وتطبخ فيه الطاهية ضحى العتيشان. اطلب «كبسة السعادة» أو المرقوق باللحم، وعندهم كبيبة حائل. الفطور من 7 الصبح، وخلطات بهاراتها تنباع لمن يبي يطبخ في بيته.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D9%83%D8%A9%20%D8%AD%D8%A7%D8%B1%D8%AA%D9%86%D8%A7%20%D8%A7%D9%84%D9%85%D9%88%D9%86%D8%B3%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20Dakkat%20Haretna",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "bateel-tahlia",
+   "name": "كافيه بتيل التحلية",
+   "area": "شارع التحلية، العليا",
+   "about": "محل التمر الذي صار مقهى: بتيل فتحت أول بوتيك للتمور في الرياض سنة 1991. اطلب القهوة السعودية مع تشكيلة تمور، وقارن بين الأصناف وأنت جالس. أغلى من أغلب المقاهي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20Bateel%20Tahlia%20Street%20Riyadh%20%D8%A8%D8%AA%D9%8A%D9%84%20%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D8%A9",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "seventies",
+   "name": "مقهى السبعينات",
+   "area": "العليا، قرب محطة مكتبة الملك فهد",
+   "about": "تلفزيونات وراديوهات من السبعينات، وعلى الجدار الملك خالد وأم كلثوم وممثلو ذاك الزمن. المقهى أخذ المركز الأول في فئته بجوائز الشريك الأدبي 2026، وفي ديسمبر 2025 استضاف لقاء عن الجغرافيا الثقافية لنجد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%D9%8A%D9%86%D8%A7%D8%AA%20Seventies%20Cafe%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "mahd",
+   "name": "مقهى مهد الثقافي",
+   "area": "النرجس، مجمع الجزلي",
+   "about": "ما فيه موسيقى أبدًا، وهذي ميزته. الدور الأرضي للسوالف، وفوق قاعة قراءة بمكتبة مختارة، ولوحات لفنانين من هنا على الجدران. فيه ورش خط عربي وأمسيات شعر، والقهوة المقطرة V60 بـ19 ريال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D9%85%D9%87%D8%AF%20%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A%20Mahd%20Cultural%20Cafe%20%D8%A7%D9%84%D9%86%D8%B1%D8%AC%D8%B3%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "sophia",
+   "name": "صوفيا",
+   "area": "قرطبة",
+   "about": "مكتبة ودار نشر ومقهى في مكان واحد. فرع الرياض فتح سنة 2022، وكتبه كلها تقريبًا بالعربي بين مؤلَّف ومترجم. اسأل عن نادي القراءة، لأن المكان يجمع قرّاء مو بس زباين.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%83%D8%AA%D8%A8%D8%A9%20%D8%B5%D9%88%D9%81%D9%8A%D8%A7%20Sophia%20Bookstore%20%D9%82%D8%B1%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "elixir-bunn",
+   "name": "إلكسير بن",
+   "area": "العليا وفروع أخرى",
+   "about": "محمصة سعودية من 2014، وواحد من فروعها كأنه معبد صغير: أقواس بلياسة طين، وأرضية تيرازو، ودرج حلزوني أزرق غامق من تصميم مكتب AZAZ. فيه مجموعة أسطوانات، ومن مشروباته المعروفة لاتيه حليب الإبل. عندهم سبعة فروع في الرياض، فاسأل عن فرع الدرج الأزرق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Elixir%20Bunn%20Coffee%20Roasters%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "the-globe",
+   "name": "ذا غلوب",
+   "area": "العليا، برج الفيصلية",
+   "about": "الكرة الزجاجية اللي تشوفها فوق البرج مطعم، تشوف منه الرياض من كل جهة. شغّال من سنة 2000. للعشاء فقط، ومن أطباقه هامور بقشرة أعشاب، والفاتورة من أعلى فئة عند ميشلان.",
+   "map": "https://www.google.com/maps/search/?api=1&query=The%20Globe%20Al%20Faisaliah%20Tower%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D9%81%D9%8A%D8%B5%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "hamsa",
+   "name": "حمسة وتغميسة",
+   "area": "التعاون",
+   "about": "يفتح 5 الفجر على كبدة حجازية وفول وشكشوكة، ويكمل بالغداء. الجمعة يوقف وقت الصلاة ويرجع 1 الظهر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Hamsa%20w%20taghmeesa%20At%20Taawun%20Riyadh",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "alrawaq-alshaabi",
+   "name": "الرواق الشعبي",
+   "area": "شارع التحلية",
+   "about": "ركن الشاهي هو السبب: أباريق كبيرة وأنواع كثيرة، ومطبخ مكشوف تشوف منه الشكشوكة اليمنية. طلب شخصين طلع بـ100 ريال في تجربة نوفمبر 2025، وكاتبة التجربة قالت الأكل عادي والشاهي أحلى. كراسي برا مو مريحة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D9%82%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "sabah-najd",
+   "name": "صبوح نجد",
+   "area": "المقيبرة، الديرة",
+   "about": "اسمه نجدي وأكله يمني، على مشية من سوق الزل. نظيف وسريع ويستقبل العوائل، ويفتح من 7 الصبح فينفع قبل الجولة. الجمعة يبدأ 12:30 الظهر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D8%A8%D9%88%D8%AD%20%D9%86%D8%AC%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D9%8A%D8%A8%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "ghubaira-street",
+   "name": "شارع عمار بن ياسر",
+   "area": "غبيرة",
+   "about": "السودان على بعد محطة مترو: انزل سكيرينة على الخط الأزرق وامش للشارع. في مطاعمه صحن مشكل يجمع الشية والأقاشي والتقلية مع القراصة أو الكسرة. بعدها قهوة في جبنة ومعها فشار ولبان، وأحسن وقت قبل المغرب بساعة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D9%85%D8%A7%D8%B1%20%D8%A8%D9%86%20%D9%8A%D8%A7%D8%B3%D8%B1%20%D8%BA%D8%A8%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tahabeesh",
+   "name": "تحابيش",
+   "area": "منفوحة",
+   "about": "مطعم مصري في الجهة المصرية من منفوحة. اطلب السمين: لحوم داخلية مشكلة مع شوربة وسلطة بـ18 ريال حسب تجربة سبتمبر 2025. روح بعد المغرب وبالمترو، لأن المواقف صعبة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Tahabeesh%20Egyptian%20restaurant%20Manfouha%20Riyadh",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dafe-alfinjan",
+   "name": "Dafe' Al-Finjan",
+   "area": "منفوحة",
+   "about": "قهوة حارة مصرية بجلسة على الرصيف: شاهي كشري ثقيل وكركديه، وممكن أحد يعزمك على دق طاولة. كمّل السهرة بعصير قصب معصور معه برتقالة كاملة من المحل القريب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Dafe%20Al-Finjan%20cafe%20Manfouha%20Riyadh",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "paragon-luha",
+   "name": "Paragon by Luha",
+   "area": "شارع عمر المختار، ثليم، جهة البطحاء",
+   "about": "من مطاعم الكيرالا القديمة جهة البطحاء، وفيه قسم للأفراد وقسم للعوائل. صينية السمك «ثالي» أو برياني لحم مطبوخ في الخيزران، واطلب خبز الآبام بعد ما يوصل الكاري عشان تاكله حار. يزدحم بسرعة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Paragon%20by%20Luha%20Restaurant%20Thulaim%20Riyadh",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "karachi-biryani",
+   "name": "Karachi Biryani",
+   "area": "شارع الأمير منصور بن عبدالعزيز، المربع",
+   "about": "إذا مليت البرياني الأصفر جرّب هنا الأبيض باللحم، وعندهم الدجاج والبقر كذلك. مكان جلوس بسيط على طريقة كراتشي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Karachi%20Biryani%20Al%20Murabba%20Riyadh",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "mezbaan-darbar",
+   "name": "Mezbaan Darbar",
+   "area": "شارع الأمير عبدالرحمن بن عبدالعزيز، الوزارات",
+   "about": "حيدر آباد في حي الوزارات: برياني على الطريقة الحيدرآبادية بسعر رخيص، وعندهم النهاري. في الحي أكثر من مطعم هندي وباكستاني، فتقدر تقارن في طلعة وحدة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Mezbaan%20Darbar%20Restaurant%20Al%20Wizarat%20Riyadh",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "al-afrah",
+   "name": "الأفراح",
+   "area": "فروع في أحياء الرياض",
+   "about": "فطور شعبي على فترتين: من 5 الفجر إلى 11:20، ثم من 6 المغرب إلى 11:40، وبينهما مقفل. فول على التاوة ومطبق وكبدة ولحسة ومعصوب، وهذا دوام أهل البلد مو دوام السياح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A3%D9%81%D8%B1%D8%A7%D8%AD%20%D9%81%D9%88%D9%84%20%D9%88%D9%85%D8%B7%D8%A8%D9%82%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20Al%20Afrah",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "romansiah",
+   "name": "الرومانسية",
+   "area": "فروع كثيرة في أحياء الرياض",
+   "about": "بدأ بفرع واحد في 1418هـ، واليوم فروعه بالعشرات في الرياض. المثلوثة هي الطبق الذي يميزه، والسعر بين 40 و80 ريال للشخص حسب دليل 2026. اختيار سهل إذا معك جمع كبير وعيال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D8%B3%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "mama-noura",
+   "name": "ماما نورة",
+   "area": "السليمانية",
+   "about": "أكثر من 30 سنة وأهل الرياض يوقفون عنده للشاورما وعصير الطبقات. يفتح 5:30 الصبح ويقفل 3 الفجر، فتلقاه شغال في أغلب ساعات اليوم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%A7%D9%85%D8%A7%20%D9%86%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "shawarma-house",
+   "name": "بيت الشاورما",
+   "area": "شارع الأمير ممدوح بن عبدالعزيز، السليمانية",
+   "about": "أول فرع انفتح في السليمانية في مايو 2000، وصاحبه خريج هندسة كهربائية من جامعة الملك سعود اختار الشاورما. اليوم على فرع السليمانية أكثر من 40 ألف تقييم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20Shawarma%20House",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "burj-alhamam",
+   "name": "برج الحمام",
+   "area": "التخصصي، المؤتمرات",
+   "about": "يذكره أهل الرياض من المطاعم التي عرّفتهم على الأكل اللبناني. الشيش برك والتبولة هما الطلب المعتاد، وفتة الحمص بعدهما. له فرع ثان على طريق العروبة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%85%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20Burj%20Al%20Hamam",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "murabba-fish",
+   "name": "سوق السمك في المربع",
+   "area": "المربع",
+   "about": "تختار سمكتك من البسطة ويطبخونها لك في مطاعم السوق مع رز الصيادية. مدينة وسط الصحراء ولها سوق سمك يشتغل من 6 الصبح إلى 11:30 بالليل، ومكانه وسط البلد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B3%D9%85%D9%83%20%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "atiqah-dates",
+   "name": "سوق عتيقة المركزي",
+   "area": "عتيقة",
+   "about": "موسم تموره ينصب كل سنة في قاعة المواسم الزراعية، ونسخة 2026 كانت الخامسة وانتهت في 30 نوفمبر. زاره من بدايته نحو 3.1 مليون شخص، وفيه مزارعون وحرفيون يبيعون بأنفسهم. الموسم القادم لم يعلن، فاسأل في الصيف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%B9%D8%AA%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20%D9%85%D9%88%D8%B3%D9%85%20%D8%A7%D9%84%D8%AA%D9%85%D9%88%D8%B1",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "table-to",
+   "name": "Table;to",
+   "area": "النخيل، طريق التخصصي",
+   "about": "فلفل شقراء ونعناع الحسا ودبس التمر على نفس الطاولة مع الميسو واليوزو. الشيف علي عبدالمجيد فاز بأول تصفية سعودية لمسابقة «بوكيوز دور» في أكتوبر 2025. ابدأ برز حساوي مقرمش، والمقبلات بين 49 و55 ريال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Table%20to%20Al%20Takhassousi%20Riyadh",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "hearth",
+   "name": "Hearth Cafe",
+   "area": "اسأل عن الحي في حسابهم",
+   "about": "لا واي فاي ولا باركود، والقائمة مكتوبة باليد على شريط ورق. زوجان سعوديان جمعوا أسطواناتهم وألعاب طاولة وآلات موسيقية في مقهى داخل حارة، ووراء رف الكتب باب سري. جرّب خلطات الشاي بالأعشاب، واسأل قبل المشوار لأنه يفتح يومين في الأسبوع.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Hearth%20Cafe%20Riyadh",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "thalath-wahat",
+   "name": "ثلاث واحات",
+   "area": "التخصصي، سفن سكوير مول",
+   "about": "مقهى ومكتبة ومساحة عمل، فتح في أغسطس 2026. الكتب بالعربي والإنجليزي، تقرأها مع كوبك أو تشتريها، وفيه طاولة مشتركة لأهل اللابتوب. اطلب ماتشا الفانيلا بحليب جوز الهند، ومواقفه تحت المول.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Thalath%20Wahat%20%D8%AB%D9%84%D8%A7%D8%AB%20%D9%88%D8%A7%D8%AD%D8%A7%D8%AA%20Seven%20Square%20Mall%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "circle-3",
+   "name": "سيركل 3 في فناء الأول",
+   "area": "حي السفارات",
+   "about": "ملاصق لفناء الأول، المركز الثقافي في حي السفارات. حوله مكتبة، وركن قراءة قصص قصيرة، ومعرض صغير في الهواء الطلق. فتة باذنجان ولازانيا وقهوة طلعت بـ130 ريال في ديسمبر 2025.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Circle%203%20Fenna%20Alawwal%20%D9%81%D9%86%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%D8%AD%D9%8A%20%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "cultural-house",
+   "name": "مقهى بيت الثقافة",
+   "area": "التعاون، واحة الملك سلمان للعلوم",
+   "about": "مكتبة حكومية فيها مقهى بالدور الأرضي، وركن للأطفال، ومساحة تقنية، ومكاتب بطابعات وماسحات للكتب. برّا جلسات على الماء وعربات أكل. الدخول بحجز مسبق حتى للمقهى، فاحجز قبل ما تجيب العيال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9%20%D9%88%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D8%B3%D9%84%D9%85%D8%A7%D9%86%20%D9%84%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20Cultural%20House",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "hjeen",
+   "name": "هجين",
+   "area": "النهضة",
+   "about": "محمصة سعودية من 2016، تجيب البن من برّا وتحمصه هنا. عندهم جلسة تذوّق مدتها ساعة بـ90 ريال، تتعلم فيها تفرّق بين قهوة شوكولاتة وقهوة فواكه بحواسك الخمس. خذ معك كيس «لادن» وجرّبه مقطر في البيت.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Hjeen%20Roasters%20%D9%87%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D9%86%D9%87%D8%B6%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "jadan",
+   "name": "Jadan Cafe",
+   "area": "العارض",
+   "about": "صاحبه سعودي واقف وراء البار بنفسه ويسلّم على زباينه بأسمائهم. سجاد فارسي ونسيج معلق ونباتات كثيرة، ومن وقت لوقت ورشة فخار. قهوة مقطرة أو طبق فطور صحي، والشخص بين 20 و40 ريال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Jadan%20Cafe%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B1%D8%B6%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "baa-bakehouse",
+   "name": "Ba'a Bakehouse",
+   "area": "الرفيعة",
+   "about": "بعيد عن زحمة مقاهي الشمال، وعلى بعد مشية قصيرة من جلسته الخارجية يبان وادي حنيفة. البراوني بالشوكولاتة البيضاء أصلها وصفة بيت، من أم صاحبته وقريباتها. خذها مع فلات وايت على بن إثيوبي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ba%27a%20Bakehouse%20%D8%A7%D9%84%D8%B1%D9%81%D9%8A%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "oly",
+   "name": "OLY Coffee House",
+   "area": "العليا، شارع شداد بن أوس",
+   "about": "فتح أواخر نوفمبر بفكرة وحدة: كيف كانت مقاهي المدينة في الثمانينات. الديكور يرجعك لذاك الوقت من أول خطوة. مكان تاخذ له أبوك وتخليه هو اللي يشرح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=OLY%20Coffee%20House%20%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "emilys",
+   "name": "إميليز براسيري",
+   "area": "المؤتمرات، راديسون كوليكشن",
+   "about": "الدور 18 وشرفتان تطلان على وسط الرياض وأبراجها، ويفتح من 7 الصباح. المطبخ متوسطي أوروبي، وأقوى أطباقه سي باس مشوي. العشاء الكامل بين 250 و350 ريال، والقهوة على نفس الإطلالة أرخص بكثير: من 25 ريال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Emily%27s%20Brasserie%20Radisson%20Collection%20Residences%20Riyadh",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "ashjar",
+   "name": "أشجار",
+   "area": "قرب محطة السلام",
+   "about": "اسمه على مسمى: نباتات في كل زاوية وطاولات طويلة تجلس عليها مع ناس ما تعرفهم. يحمّصون البن في نفس المكان، ومعه معجنات قليلة مختارة. تقدر توصله بالمترو على الخط البنفسجي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ashjar%20Cafe%20%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "yawmiyat",
+   "name": "يوميات",
+   "area": "الورود",
+   "about": "بدأت دلال الحاج إبراهيم من مطبخ بيتها، ثم محل ساندويتش وسلطة، ثم مطعم عائلي في دليل ميشلان. الوصفات لبنانية من أمها، والطاولة الثانية في نفس المكان للشيف جورج شرتوني بلمسة حديثة. فطور من 9 الصباح: مناقيش جبن وزعتر، والفتة بـ44 ريال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Yawmiyat%20by%20Dalal%20%D9%8A%D9%88%D9%85%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D8%B1%D9%88%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "beit-kull",
+   "name": "قهوة بيت كُلْ",
+   "area": "العليا، جنوب مركز الفيصلية",
+   "about": "البلاط والثريات والكراسي جابوها كلها من القاهرة. تجلس على أم كلثوم وعبدالحليم وجورج وسوف، ومنقوشة طالعة من الفرن. يسهر إلى 2:30 بعد نصف الليل في وسط الأسبوع، وفيه شيشة، ومحطة المترو على 5 دقائق مشي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Beit%20Kull%20Cafe%20%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "wathbah",
+   "name": "وثبة",
+   "area": "النرجس",
+   "about": "رفوف كتب من الأرض إلى السقف، من كل عصر ونوع، وزوايا صغيرة تختفي فيها ساعتين. نصه مكتبة ونصه مقهى. اطلب قهوتك، واقرأ أول فصل قبل ما تقرر تشتري.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Wathbah%20Coffee%20Book%20%D9%88%D8%AB%D8%A8%D8%A9%20%D8%A7%D9%84%D9%86%D8%B1%D8%AC%D8%B3%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "book-club",
+   "name": "The Book Club",
+   "area": "الياسمين",
+   "about": "عنده نظام طريف: ثلاث دقائق تتصفح فيها الكتاب قبل الشراء، وكل طلب زيادة يمد لك وقت القراءة. أغلب الرفوف أدب عربي قديم وجديد، وفيه لقاءات مع باحثين وكتّاب. اسأل عن جدول الأمسيات أول ما تدخل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=The%20Book%20Club%20Al%20Yasmin%20Riyadh",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "up-to-you",
+   "name": "Up To You",
+   "area": "الملقا",
+   "about": "مدرج من ثلاثة صفوف وشاشة كبيرة تعرض أكثر من مباراة، كأنك في الملعب ومعك قهوتك. صاحبه محمد التميمي منع التدخين عشان تجي العوائل. احجز كرسيك في المباريات الكبيرة، لأن المقاعد أقل من 100.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Up%20To%20You%20cafe%20%D8%A7%D9%84%D9%85%D9%84%D9%82%D8%A7%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "namq",
+   "name": "نمق",
+   "area": "الملقا وحطين",
+   "about": "بركة ماء تعكس الواجهة، وزخارف عربية بخط حديث. يبيع القهوة السعودية جاهزة في حافظات ومعها صناديق حلا، فتلحق قهوة ضيوفك بدون دلة ولا انتظار. وعنده قائمة فطور متأخر لمن يبي يجلس.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Namq%20Cafe%20%D9%86%D9%85%D9%82%20%D8%A7%D9%84%D9%85%D9%84%D9%82%D8%A7%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+   "page": "https://riyadh.naifalduraywish.com/eat.html"
+  }
+ ]
+}

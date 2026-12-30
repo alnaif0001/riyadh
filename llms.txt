@@ -1,0 +1,60 @@
+# أشياء لا تعرفها عن الرياض
+
+> دليل مستقل عن الرياض في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-30
+- بيانات الأماكن بصيغة JSON: https://riyadh.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [الرياض ليوم وليومين](https://riyadh.naifalduraywish.com/one-day.html): من الطين إلى الأبراج، والمترو الأزرق يشيلك بينها.
+- [أوقات الرياض وأسعارها](https://riyadh.naifalduraywish.com/hours-prices.html): أغلب المعالم مجانية، والأحد أكثرها مقفل.
+- [مترو الرياض](https://riyadh.naifalduraywish.com/metro.html): 4 ريالات، ومحطتان منه فرجة لوحدهما.
+- [الرياض مع الأطفال](https://riyadh.naifalduraywish.com/kids.html): الصبح طيارات، والعصر ماء، والعشاء على الأرض.
+- [مطاعم أكل نجدي وسعودي في الرياض](https://riyadh.naifalduraywish.com/najdi-food.html): من جلسة الأرض تحت الرواق إلى الحنيني الذي صار تشيز كيك.
+- [فطور في الرياض](https://riyadh.naifalduraywish.com/breakfast.html): كبدة مع الفجر، أو قهوة على الدور 18.
+- [كافيهات الرياض](https://riyadh.naifalduraywish.com/cafes.html): واحد بلا موسيقى، وواحد بلا واي فاي، وواحد يعدّ لك دقائق القراءة.
+- [مطاعم بإطلالة في الرياض](https://riyadh.naifalduraywish.com/view-restaurants.html): كرة زجاجية، وشرفتان في الدور 18، وكم تدفع في كل واحد.
+- [أماكن مجانية في الرياض](https://riyadh.naifalduraywish.com/free-places.html): أشهر متاحفها مجانية، وأغلى ما تدفع فيه قهوتك.
+- [كشتات وطلعات برّا الرياض](https://riyadh.naifalduraywish.com/desert-trips.html): بحيرة بين الكثبان، وروضة بعد المطر، ودرج جبلي مقاسه جمل.
+- [موسم الرياض وفعالياتها](https://riyadh.naifalduraywish.com/events.html): من الآن إلى أول رمضان، بالتاريخ والسعر.
+- [أفضل وقت لزيارة الرياض](https://riyadh.naifalduraywish.com/best-time.html): الشهر يفرق، واليوم في الأسبوع يفرق أكثر مما تتوقع.
+- [ليش سميت الرياض بهذا الاسم؟](https://riyadh.naifalduraywish.com/why-riyadh.html): ما كان اسم بلدة واحدة، ولهذا جاء بالجمع.
+
+## معالم
+- [قصر المصمك في الرياض](https://riyadh.naifalduraywish.com/masmak.html): باب كبير، وفيه باب صغير ما يمر منه إلا واحد.
+- [المتحف الوطني في الرياض](https://riyadh.naifalduraywish.com/national-museum.html): ثماني قاعات تمشي بالترتيب، من نشأة الكون إلى الحرمين.
+- [قصر المربع والقصر الأحمر وبرج المياه](https://riyadh.naifalduraywish.com/murabba.html): بيت طين، وقصر صار فندقًا، وخزان ماء انبنى راسه أول.
+- [سوق الزل في الرياض](https://riyadh.naifalduraywish.com/souq-al-zal.html): الزل هو السجاد، والحراج ما يحتاج دعوة.
+- [سور الرياض القديم](https://riyadh.naifalduraywish.com/riyadh-wall.html): السور راح، وخطه مرسوم على الشارع.
+- [قصر الحكم وجامع الإمام تركي](https://riyadh.naifalduraywish.com/qasr-al-hukm.html): جسران فوق الناس، وحديقة تحت الأرض.
+- [جسر المملكة في الرياض](https://riyadh.naifalduraywish.com/kingdom-bridge.html): الفتحة التي يعرفها كل أحد كانت حيلة على نظام البناء.
+- [كافد الرياض](https://riyadh.naifalduraywish.com/kafd.html): تمشي بين الأبراج وما تطلع للشمس.
+- [حافة العالم الرياض](https://riyadh.naifalduraywish.com/edge-of-the-world.html): اقرأ وضعها قبل ما تشغل السيارة.
+- [متنزهات الرياض](https://riyadh.naifalduraywish.com/parks.html): ماء وظل ومشي، من بحيرة سد قديم إلى نهر صنعته المدينة.
+- [متاحف الرياض](https://riyadh.naifalduraywish.com/museums.html): نفط بلا حفارة، وطيارة ركاب على الدائري، ومكتبة داخل مكتبة.
+- [البطحاء ومنفوحة في الرياض](https://riyadh.naifalduraywish.com/batha-manfuhah.html): تمشي فوق وادٍ، وتاكل من الهند والسودان ومصر.
+
+## فصول الدليل
+- [الرئيسية](https://riyadh.naifalduraywish.com/): واجهة الدليل وفهرس الفصول
+- [أسئلة عن الرياض](https://riyadh.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم الرياض](https://riyadh.naifalduraywish.com/landmarks.html): 26 معلمًا بمواعيدها
+- [قبل ما تجي](https://riyadh.naifalduraywish.com/before.html): 13 نقطة قبل الزيارة
+- [وين تاكل وتتقهوى](https://riyadh.naifalduraywish.com/eat.html): 53 مكانًا للأكل والقهوة
+- [السفرة](https://riyadh.naifalduraywish.com/food.html): 15 صنفًا ومتى تؤكل
+- [السور والقفزة](https://riyadh.naifalduraywish.com/history.html): الحارة والأبواب والماء
+- [الأرض والأودية](https://riyadh.naifalduraywish.com/nature.html): الأودية والطيور والجو
+- [الجديد والفعاليات](https://riyadh.naifalduraywish.com/new.html): وش شغال ووش جاي
+- [الرياض بالأرقام](https://riyadh.naifalduraywish.com/numbers.html): 14 رقمًا بمصادرها
+- [صنعة وعادة](https://riyadh.naifalduraywish.com/people.html): الحرف والعادات والكلمات
+- [ترجع معك](https://riyadh.naifalduraywish.com/products.html): 19 منتجًا ووين تلقاها
+- [المسارات](https://riyadh.naifalduraywish.com/routes.html): خمس جولات جاهزة
+- [أشياء لا تعرفها](https://riyadh.naifalduraywish.com/secrets.html): 30 معلومة قصيرة
+- [المجتمع](https://riyadh.naifalduraywish.com/society.html): البطحاء والأندية والتعليم
+- [الحكاية](https://riyadh.naifalduraywish.com/story.html): 27 محطة وصور قديمة
+- [الجولة](https://riyadh.naifalduraywish.com/tour.html): مجسم الأرض من فوق
+- [رحلتك](https://riyadh.naifalduraywish.com/trip.html): خطة على مقاسك
+- [عن الدليل](https://riyadh.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
