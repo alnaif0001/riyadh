@@ -37,11 +37,12 @@
 - [متنزهات الرياض](https://riyadh.naifalduraywish.com/parks.html): ماء وظل ومشي، من بحيرة سد قديم إلى نهر صنعته المدينة.
 - [متاحف الرياض](https://riyadh.naifalduraywish.com/museums.html): نفط بلا حفارة، وطيارة ركاب على الدائري، ومكتبة داخل مكتبة.
 - [البطحاء ومنفوحة في الرياض](https://riyadh.naifalduraywish.com/batha-manfuhah.html): تمشي فوق وادٍ، وتاكل من الهند والسودان ومصر.
+- [سيكس فلاجز القدية](https://riyadh.naifalduraywish.com/qiddiya.html): ألعاب تحت جرف كان يومًا قاع بحر.
 
 ## فصول الدليل
 - [الرئيسية](https://riyadh.naifalduraywish.com/): واجهة الدليل وفهرس الفصول
 - [أسئلة عن الرياض](https://riyadh.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
-- [معالم الرياض](https://riyadh.naifalduraywish.com/landmarks.html): 26 معلمًا بمواعيدها
+- [معالم الرياض](https://riyadh.naifalduraywish.com/landmarks.html): 27 معلمًا بمواعيدها
 - [قبل ما تجي](https://riyadh.naifalduraywish.com/before.html): 13 نقطة قبل الزيارة
 - [وين تاكل وتتقهوى](https://riyadh.naifalduraywish.com/eat.html): 53 مكانًا للأكل والقهوة
 - [السفرة](https://riyadh.naifalduraywish.com/food.html): 15 صنفًا ومتى تؤكل
